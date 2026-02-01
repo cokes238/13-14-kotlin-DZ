@@ -14,5 +14,5 @@ data class Magazine(
 data class DVD(
     val title: String,
     val director: String,
-    val duration: Int // минуты
+    val duration: Int
 )
